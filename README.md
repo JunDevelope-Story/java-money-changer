@@ -22,4 +22,3 @@ java -cp bin MoneyChangerFrame
 
 ## 파일
 - `src/MoneyChangerFrame.java` : 소스 코드
-- `docs/` : 실습 보고서
